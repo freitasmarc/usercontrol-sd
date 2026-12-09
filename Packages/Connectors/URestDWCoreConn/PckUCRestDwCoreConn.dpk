@@ -43,7 +43,7 @@ requires
   FireDAC,
   FireDACCommonDriver,
   FireDACCommon,
-  RestDatawareCORE;
+  RESTDWCore;   // era: RestDatawareCORE
 
 contains
   UCRestDWCoreConn in '..\..\..\Source\Connectors\UCRestDWCoreConn\UCRestDWCoreConn.pas',

@@ -11,11 +11,9 @@ object FrmPrincipal: TFrmPrincipal
   Font.Height = -11
   Font.Name = 'Tahoma'
   Font.Style = []
-  OldCreateOrder = False
   Position = poDesktopCenter
   OnClose = FormClose
   OnCreate = FormCreate
-  PixelsPerInch = 96
   TextHeight = 13
   object Label27: TLabel
     Left = 45
@@ -80,6 +78,7 @@ object FrmPrincipal: TFrmPrincipal
       477)
     object wizPgInicio: TJvWizardInteriorPage
       Header.Visible = False
+      Header.ParentFont = False
       Header.Title.Color = clNone
       Header.Title.Text = 'Assistente para a instala'#231#227'o do UserControl SWDelphi Edition'
       Header.Title.Anchors = [akLeft, akTop, akRight]
@@ -602,6 +601,7 @@ object FrmPrincipal: TFrmPrincipal
     end
     object wizPgConfiguracao: TJvWizardInteriorPage
       Header.Visible = False
+      Header.ParentFont = False
       Header.Title.Color = clNone
       Header.Title.Text = 'Assistente para a instala'#231#227'o do UserControl SWDelphi Edition'
       Header.Title.Anchors = [akLeft, akTop, akRight]
@@ -622,6 +622,9 @@ object FrmPrincipal: TFrmPrincipal
       OnNextButtonClick = wizPgConfiguracaoNextButtonClick
       OnCancelButtonClick = wizPgConfiguracaoCancelButtonClick
       OnFinishButtonClick = wizPgConfiguracaoFinishButtonClick
+      ExplicitLeft = 0
+      ExplicitWidth = 0
+      ExplicitHeight = 0
       object Label2: TLabel
         Left = 33
         Top = 47
@@ -783,6 +786,7 @@ object FrmPrincipal: TFrmPrincipal
     end
     object wizPgPacote: TJvWizardInteriorPage
       Header.Visible = False
+      Header.ParentFont = False
       Header.Title.Color = clNone
       Header.Title.Text = 'Assistente para a instala'#231#227'o do UserControl SWDelphi Edition'
       Header.Title.Anchors = [akLeft, akTop, akRight]
@@ -803,6 +807,9 @@ object FrmPrincipal: TFrmPrincipal
       OnNextButtonClick = wizPgConfiguracaoNextButtonClick
       OnCancelButtonClick = wizPgConfiguracaoCancelButtonClick
       OnFinishButtonClick = wizPgConfiguracaoFinishButtonClick
+      ExplicitLeft = 0
+      ExplicitWidth = 0
+      ExplicitHeight = 0
       inline frameDpk: TframePacotes
         Left = 0
         Top = 0
@@ -823,10 +830,12 @@ object FrmPrincipal: TFrmPrincipal
         inherited Label1: TLabel
           Left = 291
           Caption = 'Instala'#231#227'o M'#237'nima'
+          StyleElements = [seFont, seClient, seBorder]
           ExplicitLeft = 291
         end
         inherited Label9: TLabel
           Left = 17
+          StyleElements = [seFont, seClient, seBorder]
           ExplicitLeft = 17
         end
         inherited btnPacotesDesmarcarTodos: TSpeedButton
@@ -839,37 +848,45 @@ object FrmPrincipal: TFrmPrincipal
         end
         inherited Label5: TLabel
           Left = 290
+          StyleElements = [seFont, seClient, seBorder]
           ExplicitLeft = 290
         end
         inherited Label6: TLabel
           Left = 290
+          StyleElements = [seFont, seClient, seBorder]
           ExplicitLeft = 290
         end
         inherited Label7: TLabel
           Left = 290
+          StyleElements = [seFont, seClient, seBorder]
           ExplicitLeft = 290
         end
         inherited Label10: TLabel
           Left = 290
+          StyleElements = [seFont, seClient, seBorder]
           ExplicitLeft = 290
         end
         inherited Label2: TLabel
           Left = 291
           Width = 167
           Caption = 'Gera'#231#227'o de Hist'#243'rico dos Registros'
+          StyleElements = [seFont, seClient, seBorder]
           ExplicitLeft = 291
           ExplicitWidth = 167
         end
         inherited Label3: TLabel
           Left = 290
+          StyleElements = [seFont, seClient, seBorder]
           ExplicitLeft = 290
         end
         inherited Label4: TLabel
           Left = 290
+          StyleElements = [seFont, seClient, seBorder]
           ExplicitLeft = 290
         end
         inherited Label8: TLabel
           Left = 290
+          StyleElements = [seFont, seClient, seBorder]
           ExplicitLeft = 290
         end
         inherited Label11: TLabel
@@ -877,13 +894,27 @@ object FrmPrincipal: TFrmPrincipal
           Top = 309
           Width = 250
           Caption = 'Para uso com Conex'#227'o Rest (Experimental / Testes)'
+          StyleElements = [seFont, seClient, seBorder]
           ExplicitLeft = 290
           ExplicitTop = 309
           ExplicitWidth = 250
         end
+        inherited Label13: TLabel
+          StyleElements = [seFont, seClient, seBorder]
+        end
+        inherited Label12: TLabel
+          StyleElements = [seFont, seClient, seBorder]
+        end
+        inherited Label14: TLabel
+          StyleElements = [seFont, seClient, seBorder]
+        end
+        inherited Label15: TLabel
+          StyleElements = [seFont, seClient, seBorder]
+        end
         inherited Label16: TLabel
           Left = 290
           Top = 203
+          StyleElements = [seFont, seClient, seBorder]
           ExplicitLeft = 290
           ExplicitTop = 203
         end
@@ -959,6 +990,7 @@ object FrmPrincipal: TFrmPrincipal
     end
     object wizPgInstalacao: TJvWizardInteriorPage
       Header.Visible = False
+      Header.ParentFont = False
       Header.Title.Color = clNone
       Header.Title.Text = 'Assistente para a instala'#231#227'o do UserControl SWDelphi Edition'
       Header.Title.Anchors = [akLeft, akTop, akRight]
@@ -980,6 +1012,9 @@ object FrmPrincipal: TFrmPrincipal
       OnNextButtonClick = wizPgInstalacaoNextButtonClick
       OnCancelButtonClick = wizPgConfiguracaoCancelButtonClick
       OnFinishButtonClick = wizPgConfiguracaoFinishButtonClick
+      ExplicitLeft = 0
+      ExplicitWidth = 0
+      ExplicitHeight = 0
       object btnVisualizarLogCompilacao: TSpeedButton
         Left = 33
         Top = 519
@@ -1048,6 +1083,7 @@ object FrmPrincipal: TFrmPrincipal
     end
     object wizPgFim: TJvWizardInteriorPage
       Header.Visible = False
+      Header.ParentFont = False
       Header.Title.Color = clNone
       Header.Title.Text = 'Assistente para a instala'#231#227'o do UserControl SWDelphi Edition'
       Header.Title.Anchors = [akLeft, akTop, akRight]
@@ -1069,6 +1105,9 @@ object FrmPrincipal: TFrmPrincipal
       OnNextButtonClick = wizPgConfiguracaoNextButtonClick
       OnCancelButtonClick = wizPgConfiguracaoCancelButtonClick
       OnFinishButtonClick = wizPgConfiguracaoFinishButtonClick
+      ExplicitLeft = 0
+      ExplicitWidth = 0
+      ExplicitHeight = 0
       object Label9: TLabel
         Left = 39
         Top = 325

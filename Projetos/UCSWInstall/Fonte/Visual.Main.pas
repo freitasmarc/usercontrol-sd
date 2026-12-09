@@ -368,7 +368,7 @@ begin
      if VersionNumberStr = 'd16' then
         Sender.Options.Add('-NSData.Win;Datasnap.Win;Web.Win;Soap.Win;Xml.Win;Bde;Vcl;Vcl.Imaging;Vcl.Touch;Vcl.Samples;Vcl.Shell;System;Xml;Data;Datasnap;Web;Soap;Winapi;System.Win');
 
-     if MatchText(VersionNumberStr, ['d17','d18','d19','d20','d21','d22','d23','d24','d25','d26', 'd27', 'd28', 'd29']) then
+     if MatchText(VersionNumberStr, ['d17','d18','d19','d20','d21','d22','d23','d24','d25','d26', 'd27', 'd28', 'd29', 'd37']) then
      begin
        Sender.Options.Add('-NSWinapi;System.Win;Data.Win;Datasnap.Win;Web.Win;Soap.Win;Xml.Win;Bde;System;Xml;Data;Datasnap;Web;Soap;Vcl;Vcl.Imaging;Vcl.Touch;Vcl.Samples;Vcl.Shell;IBX');
      end;
@@ -703,7 +703,7 @@ begin
   // C++ Builder a partir do D2006, versões anteriores tem IDE independentes.
   ckbBCB.Enabled := MatchText(oUserControl.Installations[iVersion].VersionNumberStr,
     ['d10', 'd11', 'd12', 'd14', 'd15', 'd16', 'd17', 'd18', 'd19', 'd20',
-    'd21', 'd22', 'd23', 'd24', 'd25', 'd26', 'd27', 'd28', 'd29']);
+    'd21', 'd22', 'd23', 'd24', 'd25', 'd26', 'd27', 'd28', 'd29', 'd37']);
   if not ckbBCB.Enabled then
     ckbBCB.Checked := False;
 end;
@@ -870,7 +870,12 @@ begin
     else if oUserControl.Installations[iFor].VersionNumberStr = 'd28' then
       edtDelphiVersion.Items.Add('Delphi 11 Alexandria')
     else if oUserControl.Installations[iFor].VersionNumberStr = 'd29' then   // 04/06/2024 - Kellson Nunes Rocha: Foi acrescentado a versão d29 athens para o matchtext
-      edtDelphiVersion.Items.Add('Delphi 12 Athens');
+      edtDelphiVersion.Items.Add('Delphi 12 Athens')
+    else if oUserControl.Installations[iFor].VersionNumberStr = 'd37' then   // 07/10/2026 - MARCONES FREITAS - Acrescentado Delphi 13
+      edtDelphiVersion.Items.Add('Delphi 13 Florence')
+    else
+      edtDelphiVersion.Items.Add('Delphi ' + oUserControl.Installations[iFor].VersionNumberStr);
+
 
     // -- Evento disparado antes de iniciar a execução do processo.
     oUserControl.Installations[iFor].DCC32.OnBeforeExecute := BeforeExecute;

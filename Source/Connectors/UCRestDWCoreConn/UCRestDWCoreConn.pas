@@ -60,7 +60,7 @@ uses
   System.SysUtils,
   Data.DB,
 
-  uRESTDWPoolerDB,
+  uRESTDWBasicDB,
 
   UCDataConnector;
 
@@ -68,7 +68,7 @@ type
   TUCRestDWCoreConn = class(TUCDataConnector)
   private
     FSchema: String;
-    FDataBase: TRESTDWDataBase;
+    FDataBase: TRESTDWDatabasebaseBase;
     function GetAbout: string;
   protected
     procedure Notification(AComponent: TComponent;
@@ -87,7 +87,7 @@ type
     procedure CloseDataSet(DataSet : TDataSet); override;
     procedure OpenDataSet(DataSet : TDataSet); override;
   published
-    property DataBase : TRESTDWDataBase read FDataBase write FDataBase;
+    property DataBase : TRESTDWDatabasebaseBase read FDataBase write FDataBase;
     property SchemaName: String read FSchema write FSchema;
     property About : string read GetAbout;
   end;
